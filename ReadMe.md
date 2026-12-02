@@ -262,17 +262,3 @@ Derived in `analyze.py` (not stored during simulation):
 * SNAP data files must be downloaded separately from SNAP.
 * The repository assumes **Python ≥ 3.10**.
 * All plots are saved in **SVG format** for publication use.
-
----
-
-## 11. Citation
-
-If you use this codebase in academic work, please cite the associated paper or contact the author for citation details.
-
----
-
-If you want, I can next:
-
-* add a **Quick Start** section
-* provide a **reproducibility checklist**
-* or tailor this README for a **journal supplementary material**
